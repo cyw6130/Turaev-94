@@ -705,8 +705,8 @@ TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
 LEAN_STATUS: IN_PROGRESS
-LEAN_REF: Turaev94.OperatorProofs.Crossing.projection_isGeneric, Turaev94.OperatorProofs.BendChart.projection_isGeneric, Turaev94.OperatorProofs.realizes_of_single_event
-LEAN_NOTE: The explicit crossing and bend projections have isolated singular levels. Generic position and slicing for arbitrary representatives remain open.
+LEAN_REF: Turaev94.RibbonGraphs.StandardProjection.exists_slicedProjection_of_morseStandardProjection, Turaev94.RibbonGraphs.StandardProjection.IsGeneric.nonempty_slicedProjection
+LEAN_NOTE: A standard projection with interior nondegenerate height critical points admits an isotopic complete slicing, preserving coupon-freeness for tangles. Constructing such a standard projection for each input tangle remains open.
 NOTE: SOURCE_GAP: Line 1498 asserts that a small deformation makes the diagram generic. It does not construct a perturbation relative to the boundary that preserves the isotopy class and crossing data, makes the interior extrema Morse, and separates all critical and crossing heights.
 
 NODE: I.3.1#events
@@ -732,8 +732,8 @@ TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
 LEAN_STATUS: PROVED
-LEAN_REF: Turaev94.OperatorProofs.BendChart.realizes_cupNeg, Turaev94.OperatorProofs.BendChart.realizes_capNeg, Turaev94.OperatorProofs.Crossing.realizes_crossing
-LEAN_NOTE: The two opposite bends and both signs of the Y and T crossings realize their expanded words on the specified geometric representatives.
+LEAN_REF: Turaev94.OperatorProofs.BendChart.realizes_cupNeg, Turaev94.OperatorProofs.BendChart.realizes_capNeg, Turaev94.OperatorProofs.Crossing.realizes_crossing, Turaev94.RibbonWord.realizes_ofGenerator, Turaev94.OperatorProofs.realizes_sliceEvent
+LEAN_NOTE: Each generator realizes its prescribed representative. The opposite bends and both signs of the Y and T crossings realize their expanded words, giving the same realization statement for every slice event.
 NOTE: Direction of T expansion is (3.1.c); the source substitutes Y from (3.1.b). These are geometric identities independent of the operator theorem.
 
 NODE: I.3.1.1
@@ -760,9 +760,9 @@ EDGE: I.2.2 | sources/turaev94_ch1.md#I.3.1.1@L1512-L1512 | In the graph case al
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.RibbonWord.realizes_ofGenerator, Turaev94.RibbonWord.realizesTangle_ofGenerator, Turaev94.OperatorProofs.realizes_readWord, Turaev94.RibbonGraphs.StandardProjection.exists_slicedProjection_of_morseStandardProjection
+LEAN_NOTE: Every generator realizes its prescribed representative. Reading a slicing gives a generating word for that class. Generation for every input graph or tangle still requires existence of a sliced representative for every class.
 NOTE: -
 
 NODE: I.3.2#relations
@@ -977,9 +977,9 @@ EDGE: I.3.1#events | sources/turaev94_ch1.md#I.4.3@L1944-L1944 | Substitute (2.5
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: IN_PROGRESS
-LEAN_REF: Turaev94.OperatorProofs.realizes_readWord, Turaev94.OperatorProofs.realizes_vertical
-LEAN_NOTE: Each supplied slicing realizes its read word, including the empty-event vertical slicing. Existence of the cuts for every generic diagram remains open.
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.StandardProjection.IsGeneric.nonempty_slicedProjection, Turaev94.OperatorProofs.realizes_readWord, Turaev94.RibbonGraphs.StandardProjection.SlicedProjection.couponFree_readWord, Turaev94.RibbonGraphs.StandardProjection.exists_slicedProjection_of_morseStandardProjection
+LEAN_NOTE: Every generic projection admits a complete slicing. Its read word realizes the isotopy class of the original surface and is coupon-free for tangles. A Morse standard projection admits such a slicing after a collar-fixing ambient isotopy.
 NOTE: -
 
 NODE: I.4.4#mixed
@@ -1437,9 +1437,9 @@ EDGE: I.4.7 | sources/turaev94_ch1.md#I.4.8-normal-realization@L2293-L2293 | Whe
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonWord.exists_realizes, Turaev94.RibbonWord.exists_realizesTangle, Turaev94.RibbonWord.realizes_ofGenerator, Turaev94.RibbonGraphs.Curl.realizesTangle_twist
+LEAN_NOTE: Every typed word has a sliced graph realization. For a coupon-free word the witness belongs to the tangle quotient and its read word is equivalent using tangle relations. The signed curl realizes the twist generator.
 NOTE: SOURCE_GAP: Line 2293 identifies the words literally. With the reading of I.4.3, a sliced curl has extrema and a crossing, so the normal twist word is obtained up to equivalence using I.4.7. The text does not give a separate construction and comparison for every choice of slice.
 
 NODE: I.3.3
@@ -1643,9 +1643,9 @@ EDGE: I.4.2 | sources/turaev94_ch1.md#I.3.1-compose-tensor@L1890-L1898 | Recursi
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: IN_PROGRESS
-LEAN_REF: Turaev94.OperatorProofs.exists_stacked_wordClass, Turaev94.OperatorProofs.exists_juxtaposed_wordClass
-LEAN_NOTE: These lemmas use the composition and tensor realization equivalences from the geometric presentation. Anchor #1 supplies the class operations.
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.StandardProjection.SlicedProjection.exists_sliced_stack, Turaev94.RibbonGraphs.StackedRepresentative.realizes_comp_of_slicings, Turaev94.RibbonGraphs.StandardProjection.SlicedProjection.exists_sliced_juxtaposition, Turaev94.RibbonGraphs.IsJuxtaposition.realizes_tensor_of_slicings
+LEAN_NOTE: Slicings of the inputs give a sliced stack and a sliced representative of the juxtaposed class. Every stack or juxtaposition of those representatives realizes the corresponding composite or tensor word. The converse in the frozen completeness statements still requires geometric soundness.
 NOTE: SOURCE_GAP: The presentation is stated in terms of morphisms. The explicit two-sided representative predicates, and comparison of every slicing with stacking and juxtaposition, are not independently proved in the book.
 
 NODE: RibbonTangleCompleteness
@@ -2174,8 +2174,8 @@ TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
 LEAN_STATUS: IN_PROGRESS
-LEAN_REF: Turaev94.exists_ribbonGraph_operator_of_inputs, Turaev94.OperatorProofs.realizes_sliceEvent
-LEAN_NOTE: The assembly takes a graph word presentation and realization of the elementary generators as hypotheses.
+LEAN_REF: Turaev94.exists_ribbonGraph_operator_of_inputs, Turaev94.RibbonWord.realizes_ofGenerator, Turaev94.OperatorProofs.realizes_sliceEvent
+LEAN_NOTE: The prescribed representatives realize all generating words. The operator assembly still requires a presentation of the geometric graph category by words.
 NOTE: -
 
 NODE: I.2.5#normalized-uniqueness
@@ -2234,8 +2234,8 @@ TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
 LEAN_STATUS: IN_PROGRESS
-LEAN_REF: Turaev94.exists_ribbonGraph_operator_of_inputs
-LEAN_NOTE: The category input is sealed. The geometric word presentation and the general generator realization clause remain inputs to the operator assembly.
+LEAN_REF: Turaev94.exists_ribbonGraph_operator_of_inputs, Turaev94.RibbonWord.realizes_ofGenerator
+LEAN_NOTE: The sealed category theorem and generator realization supply two inputs to the operator assembly. The geometric word presentation remains open.
 NOTE: -
 
 NODE: I.2.6.1

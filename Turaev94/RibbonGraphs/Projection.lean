@@ -141,6 +141,10 @@ def _root_.Turaev94.RibbonWord.CouponFree {C : Type*} [Category* C] [MonoidalCat
   | .ofGenerator _ => True
   | .comp f g | .tensor f g => f.CouponFree ∧ g.CouponFree
 
+theorem _root_.Turaev94.RibbonWord.couponFree_crossing (sign : CrossingSign) (a b : SignedColor C) :
+    (RibbonWord.crossing sign a b).CouponFree := by
+  cases a <;> cases b <;> simp [RibbonWord.crossing, RibbonWord.t, RibbonWord.y, RibbonWord.CouponFree]
+
 namespace StandardProjection
 
 variable {G : ColoredRibbonSurface C s t}
