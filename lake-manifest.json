@@ -123,7 +123,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "Turaev-94",
+  "name": "Turaev94",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

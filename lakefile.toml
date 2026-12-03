@@ -1,4 +1,4 @@
-name = "Turaev-94"
+name = "Turaev94"
 defaultTargets = ["QuantumTopology"]
 
 [[require]]
