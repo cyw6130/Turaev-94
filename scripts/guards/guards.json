@@ -1,0 +1,7 @@
+{
+  "library_dirs": ["QuantumTopology"],
+  "manifest": "frozen-anchors.json",
+  "allow": {},
+  "extra_tokens": {},
+  "extra_attributes": []
+}
