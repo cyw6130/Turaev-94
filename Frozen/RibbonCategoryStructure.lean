@@ -59,7 +59,7 @@ theorem exists_ribbonGraph_category (C : Type u) [Category.{v} C] [MonoidalCateg
        ∀ (s t : T) (g : RibbonTangleHom C s t),
          HEq (incl.map (cast (tsame s t).symm g)) (arrow s t g.toRibbonGraphHom)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.RibbonCategoryStructure.result C
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

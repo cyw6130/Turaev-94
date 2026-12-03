@@ -7,7 +7,7 @@ CONVENTIONS: First-edition figure, direction and composition conventions. Smooth
 STANDING_ASSUMPTIONS: -
 EXTERNAL_POLICY: For each result invoked outside the five pinned sources, identify what is consumed and its use site. Local ring, category, rank and coloring hypotheses remain quantified within their statements. An argument missing from the supplied text is recorded at the bridge where it is needed.
 FROZEN_ANCHORS: RibbonCategoryStructure, RibbonGraphCompleteness, RibbonTangleCompleteness, RibbonWordEvaluation, RibbonOperator, ModularUnits, SurgeryNormalization, KirbyInvariance, ModularGroup, ModularSemisimpleVerlinde, ModularVerlinde, HopfYangBaxter, HopfDrinfeld, HopfRepRibbon, HopfQuasimodular, HopfModular
-FROZEN_MANIFEST: frozen-anchors.json | sha256:0e1f177531684c911fe053c5784354ff0fcd3f29bc91362c7275493d40a0051d
+FROZEN_MANIFEST: frozen-anchors.json | sha256:b18e614ed1f278bf1a05d34d6af02a866d543cffbc23ee47309a79dac7be0e09
 WRITER: codex-writer-s1
 GLOBAL_REVIEWER: codex-global-reviewer-01a23cabaf
 GLOBAL_REVIEW_REF: docs/reviews/depgraph-global-review-r2.md
@@ -43,9 +43,9 @@ ROUTE_FOR: -
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.WordEquiv, Turaev94.RibbonGraphs.monoidalCategoryOfAppend, Turaev94.exists_ribbonGraph_category
+LEAN_NOTE: The structural word relations encode the strict laws. On graph classes, append gives the object tensor and the coherence maps transport along list equality.
 NOTE: -
 
 NODE: I.1.1#coherence
@@ -479,9 +479,9 @@ ROUTE_FOR: -
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.RibbonSurface, Turaev94.RibbonGraphs.AmbientIsotopy, Turaev94.RibbonGraphs.ColoredMatching, Turaev94.RibbonGraphs.ambientIsotopic_equivalence
+LEAN_NOTE: The approved carrier uses smooth vertical collars and ambient isotopies fixing both boundary planes.
 NOTE: -
 
 NODE: I.2.1#standard
@@ -534,8 +534,8 @@ EDGE: I.2.1 | sources/turaev94_ch1.md#I.2.2@L1037-L1047 | Coupon bases, oriented
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.RibbonSurface.signedColor, Turaev94.RibbonGraphs.RibbonSurface.couponBoundary, Turaev94.RibbonGraphs.ColoredRibbonSurface, Turaev94.RibbonGraphs.ColoredMatching
 LEAN_NOTE: -
 NOTE: -
 
@@ -562,8 +562,8 @@ EDGE: I.2.1 | sources/turaev94_ch1.md#I.2.3-stack@L1069-L1071 | The quotient is 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.exists_stackedRepresentative, Turaev94.RibbonGraphs.StackedRepresentative.ambientIsotopic_of_ambientIsotopic, Turaev94.RibbonGraphs.exists_stack_operation, Turaev94.exists_ribbonGraph_category
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: The quoted construction asserts the category on isotopy classes; it does not build smooth collared representatives, extend isotopies through gluing, or prove unit and associativity isotopies in that model.
 
@@ -590,8 +590,8 @@ EDGE: I.2.1 | sources/turaev94_ch1.md#I.2.3-juxtapose@L1073-L1073 | The construc
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.exists_juxtaposition, Turaev94.RibbonGraphs.IsJuxtaposition.isotopyClass_eq_juxtapose, Turaev94.RibbonGraphs.RibbonGraphHom.juxtapose_assoc, Turaev94.RibbonGraphs.stack_operation_interchange, Turaev94.exists_ribbonGraph_category
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: The text calls strict monoidality obvious. Independence of representative and placements, existence with fixed boundary segments, and interchange in the collared model are separate obligations.
 
@@ -619,8 +619,8 @@ EDGE: I.2.3#juxtapose | sources/turaev94_ch1.md#I.2.3-subcategory@L1083-L1083 | 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.couponFree_of_nonempty_stackedRepresentative, Turaev94.RibbonGraphs.RibbonTangleHom.toRibbonGraphHom_juxtapose, Turaev94.RibbonGraphs.exists_tangle_inclusion, Turaev94.exists_ribbonGraph_category
 LEAN_NOTE: -
 NOTE: -
 
@@ -647,9 +647,9 @@ EDGE: I.2.1 | sources/turaev94_ch1.md#I.2.3-collar-transport@L937-L939 | Source 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonGraphs.AmbientIsotopic.exists_flat_matching, Turaev94.RibbonGraphs.StackAssembly.coloredSurface, Turaev94.RibbonGraphs.StackedRepresentative.ambientIsotopic_of_ambientIsotopic, Turaev94.exists_ribbonGraph_category
+LEAN_NOTE: On the approved collared surfaces, flattening a matching near the seam allows stacking to descend. The assembled surface carries the ordered coupon morphisms.
 NOTE: SOURCE_GAP: I.2.1–2.3 describe embedded surfaces meeting the planes orthogonally and isotopies constant on their intervals. No relative collar-straightening and ambient-extension proof, or typed nonstrict color transport, is supplied for the frozen model.
 
 NODE: RibbonCategoryStructure
@@ -677,8 +677,8 @@ EDGE: I.2.3#collar-transport | sources/turaev94_ch1.md#RibbonCategoryStructure@L
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.exists_ribbonGraph_category
 LEAN_NOTE: -
 NOTE: -
 
@@ -704,9 +704,9 @@ EDGE: I.2.1#standard | sources/turaev94_ch1.md#I.3.1-generic@L1496-L1498 | Start
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.OperatorProofs.Crossing.projection_isGeneric, Turaev94.OperatorProofs.BendChart.projection_isGeneric, Turaev94.OperatorProofs.realizes_of_single_event
+LEAN_NOTE: The explicit crossing and bend projections have isolated singular levels. Generic position and slicing for arbitrary representatives remain open.
 NOTE: SOURCE_GAP: Line 1498 asserts that a small deformation makes the diagram generic. It does not construct a perturbation relative to the boundary that preserves the isotopy class and crossing data, makes the interior extrema Morse, and separates all critical and crossing heights.
 
 NODE: I.3.1#events
@@ -731,9 +731,9 @@ EDGE: I.2.1#standard | sources/turaev94_ch1.md#I.3.1-events@L1500-L1510 | Isotop
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.OperatorProofs.BendChart.realizes_cupNeg, Turaev94.OperatorProofs.BendChart.realizes_capNeg, Turaev94.OperatorProofs.Crossing.realizes_crossing
+LEAN_NOTE: The two opposite bends and both signs of the Y and T crossings realize their expanded words on the specified geometric representatives.
 NOTE: Direction of T expansion is (3.1.c); the source substitutes Y from (3.1.b). These are geometric identities independent of the operator theorem.
 
 NODE: I.3.1.1
@@ -977,9 +977,9 @@ EDGE: I.3.1#events | sources/turaev94_ch1.md#I.4.3@L1944-L1944 | Substitute (2.5
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.OperatorProofs.realizes_readWord, Turaev94.OperatorProofs.realizes_vertical
+LEAN_NOTE: Each supplied slicing realizes its read word, including the empty-event vertical slicing. Existence of the cuts for every generic diagram remains open.
 NOTE: -
 
 NODE: I.4.4#mixed
@@ -1643,9 +1643,9 @@ EDGE: I.4.2 | sources/turaev94_ch1.md#I.3.1-compose-tensor@L1890-L1898 | Recursi
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.OperatorProofs.exists_stacked_wordClass, Turaev94.OperatorProofs.exists_juxtaposed_wordClass
+LEAN_NOTE: These lemmas use the composition and tensor realization equivalences from the geometric presentation. Anchor #1 supplies the class operations.
 NOTE: SOURCE_GAP: The presentation is stated in terms of morphisms. The explicit two-sided representative predicates, and comparison of every slicing with stacking and juxtaposition, are not independently proved in the book.
 
 NODE: RibbonTangleCompleteness
@@ -1909,9 +1909,9 @@ EDGE: I.3.5#twist-square | sources/turaev94_ch1.md#I.3.5-tangle-functor@L1743-L1
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.OperatorProofs.PresentedArrows.operator, Turaev94.OperatorProofs.PresentedArrows.exists_operator_monoidal, Turaev94.RibbonGraphs.exists_tangle_inclusion
+LEAN_NOTE: The functor and its monoidal comparisons are constructed on presented graph arrows. Descent to geometric tangles still requires a word presentation.
 NOTE: -
 
 NODE: I.3.5#crossing-values
@@ -2173,9 +2173,9 @@ EDGE: I.3.5#crossing-values | sources/turaev94_ch1.md#I.2.5@L1770-L1770 | Verify
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.exists_ribbonGraph_operator_of_inputs, Turaev94.OperatorProofs.realizes_sliceEvent
+LEAN_NOTE: The assembly takes a graph word presentation and realization of the elementary generators as hypotheses.
 NOTE: -
 
 NODE: I.2.5#normalized-uniqueness
@@ -2202,9 +2202,9 @@ EDGE: I.3.5#coherent-evaluation | sources/turaev94_ch1.md#I.2.5-normalized-uniqu
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.OperatorProofs.category_eq_of_stacking, Turaev94.OperatorProofs.PresentedArrows.functor_eq_of_defining, Turaev94.OperatorProofs.PresentedArrows.operator_map_arrow, Turaev94.OperatorProofs.realizes_readWord
+LEAN_NOTE: Anchor #1 supplies all geometric inputs for category uniqueness. Functor uniqueness and the slicing formula use a presentation of all graph arrows by words with the prescribed generator images.
 NOTE: SOURCE_GAP: Theorem I.2.5 proves uniqueness of the ordinary functor for strict V. The literal equality of category structures under hom transports and the normalization of strong monoidal comparisons on the chosen recursive boundary objects require additional bookkeeping.
 
 NODE: RibbonOperator
@@ -2233,9 +2233,9 @@ EDGE: I.2.5#normalized-uniqueness | sources/turaev94_ch1.md#RibbonOperator@L1627
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.exists_ribbonGraph_operator_of_inputs
+LEAN_NOTE: The category input is sealed. The geometric word presentation and the general generator realization clause remain inputs to the operator assembly.
 NOTE: -
 
 NODE: I.2.6.1
