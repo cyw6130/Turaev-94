@@ -1,5 +1,5 @@
 name = "Turaev94"
-defaultTargets = ["QuantumTopology"]
+defaultTargets = ["Turaev94"]
 
 [[require]]
 name = "TauCeti"
@@ -7,5 +7,5 @@ git = "https://github.com/TauCetiProject/TauCeti"
 rev = "2fd255d997f47c0b5d834ee416c7015d55444ce5"
 
 [[lean_lib]]
-name = "QuantumTopology"
-globs = ["QuantumTopology", "QuantumTopology.+"]
+name = "Turaev94"
+globs = ["Turaev94", "Turaev94.+"]

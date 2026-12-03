@@ -1,5 +1,5 @@
 {
-  "library_dirs": ["QuantumTopology"],
+  "library_dirs": ["Turaev94"],
   "manifest": "frozen-anchors.json",
   "allow": {},
   "extra_tokens": {},

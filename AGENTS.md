@@ -1,10 +1,12 @@
-# QuantumTopology 工作约定
+# Turaev94 工作约定
 
-数学源以 `sources/paper_v2.tex` 为准，用 `sources/notation_alignment.md` 和 Turaev [T94] 核对符号方向、量词与基环条件。按已安装的 `lean-workflow`、`lean-project-architecture` 和 `lean-naming-style` 开发。定义应在声明的整个载体上有源稿规定的意义。
+数学源以 `sources/paper_v2.tex`、`sources/notation_alignment.md` 及 Turaev 1994 年第一版的三个本地章节 `sources/turaev94_ch1.md`、`sources/turaev94_ch2.md`、`sources/turaev94_ch11.md` 为准。定理编号、图号、方向、标量和量词均按第一版核对。按已安装的 `lean-workflow`、`lean-project-architecture` 和 `lean-naming-style` 开发。定义应在声明的整个载体上有源稿规定的意义。
+
+第一期分为 `RibbonCategories`、`RibbonGraphs`、`ModularCategories`、`KirbyCalculus` 和 `RibbonHopf`。三维图使用具有竖直领圈的光滑带、环带和券片，等价关系使用固定边界平面的光滑环境同痕。当前工具链以 `ContDiff ℝ (⊤ : ℕ∞)` 表示光滑，以 `ContDiff ℝ (⊤ : WithTop ℕ∞)` 表示实解析。第二期包括讲义 §8 和 Turaev XI.6–7、XII 的量子群、Jones 与 WRT，讲义 §2.2–2.3 的四维手柄体和光滑 Kirby 逆定理，以及 Turaev III–X 的 TQFT 与 shadows。
 
 每个项目 Lean 文件依次使用 Yuwen Chen 的 2026 年 Apache-2.0 版权头、`module`、必要的公开导入、模块文档和 `@[expose] public section`。根模块汇集公开导入。生产模块须通过零警告编译，禁止自定义公理、未登记的 `sorry`、`admit` 和对草案证明的依赖。
 
-候选定理先在忽略的 `.probes/` 中精化，独立审阅载体与量词，将精确命令交作者审批，然后清除探针。获得作者批准后按架构技能逐声明冻结并登记来源、导出名、文件哈希、提供者与状态。禁止在普通模块中使用草案。
+第一期精确候选文件保存在 `docs/stage1-keystone-proposals.md`。候选定理先在忽略的 `.probes/` 中精化，独立审阅载体与量词，将精确命令交作者审批，然后清除探针。获得作者批准后按架构技能逐声明冻结并登记来源、导出名、文件哈希、提供者与状态。禁止在普通模块中使用草案。
 
 ## 离线构建
 
@@ -14,7 +16,7 @@
 export PATH="$HOME/.elan/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 export LAKE_CONFIG=/Users/cyw6130/Unipat/tauceti-rt/tauceti-lake-cache.toml
 export LAKE_CACHE_DIR="$PWD/.lake/cache"
-lake build QuantumTopology
+lake build Turaev94
 ```
 
 ## 检查
@@ -25,9 +27,9 @@ lake build QuantumTopology
 py=/Users/cyw6130/opt/sage-env/bin/python3.12
 skills=/Users/cyw6130/Unipat/LeanAutoformalizationSkills/skills
 checkers=/Users/cyw6130/Unipat/lean-quantum-topology-campaign/checkers
-files=(QuantumTopology.lean QuantumTopology/**/*.lean)
+files=(Turaev94.lean Turaev94/**/*.lean)
 "$py" -B "$skills/lean-project-architecture/scripts/check_lean_modules.py" --root . --files "${files[@]}"
-"$py" -B "$checkers/check_duplicate_names.py" --root . --library QuantumTopology
+"$py" -B "$checkers/check_duplicate_names.py" --root . --library Turaev94
 ```
 
 首次建仓用外部静态检查器的词法扫描检查全部源文件。取得含已审阅规则及冻结清单的基准提交后，可使用同一检查器的 `--base` 模式。
@@ -50,10 +52,10 @@ PY
 对已核对 Lake 配置与依赖的本地树运行外部公理检查器。每次都传入模块列表，包含仅有定义的模块。
 
 ```zsh
-qt_modules=()
-for f in "${files[@]}"; do qt_modules+=("${${f%.lean}//\//.}"); done
+turaev_modules=()
+for f in "${files[@]}"; do turaev_modules+=("${${f%.lean}//\//.}"); done
 "$py" -B "$checkers/axiom_check.py" --root . --production-root-is-trusted-base \
-  --toolchain /Users/cyw6130/Unipat/lean-quantum-topology-campaign/toolchain "${qt_modules[@]}"
+  --toolchain /Users/cyw6130/Unipat/lean-quantum-topology-campaign/toolchain "${turaev_modules[@]}"
 test ! -e .probes
 git status --short --branch
 ```
