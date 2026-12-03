@@ -1,5 +1,5 @@
 name = "Turaev94"
-defaultTargets = ["Turaev94"]
+defaultTargets = ["Turaev94", "Frozen"]
 
 [[require]]
 name = "TauCeti"
@@ -9,3 +9,7 @@ rev = "2fd255d997f47c0b5d834ee416c7015d55444ce5"
 [[lean_lib]]
 name = "Turaev94"
 globs = ["Turaev94", "Turaev94.+"]
+
+[[lean_lib]]
+name = "Frozen"
+globs = ["Frozen.+"]

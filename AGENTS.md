@@ -6,7 +6,7 @@
 
 每个项目 Lean 文件依次使用 Yuwen Chen 的 2026 年 Apache-2.0 版权头、`module`、必要的公开导入、模块文档和 `@[expose] public section`。根模块汇集公开导入。生产模块须通过零警告编译，禁止自定义公理、未登记的 `sorry`、`admit` 和对草案证明的依赖。
 
-第一期精确候选文件保存在 `docs/stage1-keystone-proposals.md`。候选定理先在忽略的 `.probes/` 中精化，独立审阅载体与量词，将精确命令交作者审批，然后清除探针。获得作者批准后按架构技能逐声明冻结并登记来源、导出名、文件哈希、提供者与状态。禁止在普通模块中使用草案。
+新候选先在忽略的 `.probes/` 中精化，独立审阅载体与量词，将精确命令交作者审批，然后清除探针。第一期十六条已批准声明见 `approvals/stage1-approval.json`，冻结登记以 `frozen-anchors.json` 为准。每个 `Frozen/*.lean` 文件只导出一条定理。`DRAFT_SORRY` 仅允许该文件证明标记之间的 `by sorry`。该状态表示 `FROZEN_UNPROVED`。生产模块（含根模块）和提供者禁止直接或间接导入草案或使用其声明。草案的提供者只允许由对应冻结模块导入。封板时仅替换登记证明体，按提供者精确装配并独立审计；改变命题须经作者重新批准并版本化。
 
 ## 离线构建
 
@@ -17,19 +17,22 @@ export PATH="$HOME/.elan/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 export LAKE_CONFIG=/Users/cyw6130/Unipat/tauceti-rt/tauceti-lake-cache.toml
 export LAKE_CACHE_DIR="$PWD/.lake/cache"
 lake build Turaev94
+lake build Frozen
 ```
 
 ## 检查
 
-以下命令使用本机 zsh，覆盖根模块及其全部子模块。首次建仓和未暂存文件采用显式文件列表。模块检查器会把 `--files` 中的相对路径拼到 `--root` 后面。
+以下命令使用本机 zsh，覆盖生产库、提供者及冻结库。首次建仓和未暂存文件采用显式文件列表。模块检查器会把 `--files` 中的相对路径拼到 `--root` 后面。
 
 ```zsh
 py=/Users/cyw6130/opt/sage-env/bin/python3.12
 skills=/Users/cyw6130/Unipat/LeanAutoformalizationSkills/skills
 checkers=/Users/cyw6130/Unipat/lean-quantum-topology-campaign/checkers
-files=(Turaev94.lean Turaev94/**/*.lean)
+production=(Turaev94.lean Turaev94/**/*.lean)
+files=("${production[@]}" Frozen/*.lean)
+"$py" -B "$checkers/check_frozen_anchors.py" --root . --manifest frozen-anchors.json
 "$py" -B "$skills/lean-project-architecture/scripts/check_lean_modules.py" --root . --files "${files[@]}"
-"$py" -B "$checkers/check_duplicate_names.py" --root . --library Turaev94
+"$py" -B "$checkers/check_duplicate_names.py" --root .
 ```
 
 首次建仓用外部静态检查器的词法扫描检查全部源文件。取得含已审阅规则及冻结清单的基准提交后，可使用同一检查器的 `--base` 模式。
@@ -42,8 +45,10 @@ from pathlib import Path
 sys.path.insert(0, sys.argv[1])
 from static_checks import scan, tokens_of
 cfg = json.loads(Path("scripts/guards/guards.json").read_text())
+drafts = {entry["path"] for entry in json.loads(Path(cfg["manifest"]).read_text())["anchors"]
+          if entry["state"] == "DRAFT_SORRY"}
 errors = [e for f in sys.argv[2:] for e in
-          scan(f, Path(f).read_text(), tokens_of(cfg), cfg, set())]
+          scan(f, Path(f).read_text(), tokens_of(cfg), cfg, drafts)]
 print("\n".join(errors) or f"STATIC_CHECKS: PASS ({len(sys.argv) - 2} files)")
 sys.exit(bool(errors))
 PY
@@ -53,7 +58,7 @@ PY
 
 ```zsh
 turaev_modules=()
-for f in "${files[@]}"; do turaev_modules+=("${${f%.lean}//\//.}"); done
+for f in "${production[@]}"; do turaev_modules+=("${${f%.lean}//\//.}"); done
 "$py" -B "$checkers/axiom_check.py" --root . --production-root-is-trusted-base \
   --toolchain /Users/cyw6130/Unipat/lean-quantum-topology-campaign/toolchain "${turaev_modules[@]}"
 test ! -e .probes

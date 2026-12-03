@@ -1,0 +1,156 @@
+Phase 0 freeze and Phase 1–5 extraction | 2026-12-03/04, Asia/Shanghai
+Package root /Users/cyw6130/Unipat/lean-quantum-topology
+Approved proposal revision 586b11200641c44c736662def92d058b87a1fde0
+No changes staged or committed.
+
+Approved bytes and elaborated interface
+Each original command came from its listed inclusive proposal line range at the approved revision. All 16 original SHA-256 values and all 16 frozen whole-file hashes agree with approvals/stage1-approval.json. The manifest records the immutable prefix and suffix hashes separately. The only added import is a private import of the declaration-free provider required by check_frozen_anchors.py. Every approved public import is retained in its original order.
+APPROVED/FROZEN ABI: PASS (16/16 canonical types, universe parameters, binder kinds and referenced constants; same dependency oleans)
+stmt_check.py also compared the project definition closures. Its command-line interface requires a plain-file draft. A temporary adapter combined the 16 approved theorem commands in separate sections with their imports. The candidate side comprised only the 16 Frozen modules, with sorryAx explicitly permitted for this comparison only. The original-module comparison above used the exact approved file bytes individually. Neither comparison seals a theorem.
+MATCH Turaev94.QuasitriangularHopfAlgebra.exists_drinfeldUnit
+MATCH Turaev94.ModularHopfAlgebra.exists_quasimodular_rep
+MATCH Turaev94.QuasimodularCategory.exists_modular_quotient
+MATCH Turaev94.RibbonHopfAlgebra.exists_ribbon_rep
+MATCH Turaev94.QuasitriangularHopfAlgebra.yang_baxter
+MATCH Turaev94.ModularCategory.exists_unique_kirby_invariant
+MATCH Turaev94.ModularCategory.exists_projective_representation
+MATCH Turaev94.SemisimpleCategory.verlinde_moore_seiberg
+MATCH Turaev94.ModularCategory.isUnit_anomaly_and_globalDimension
+MATCH Turaev94.ModularCategory.verlinde
+MATCH Turaev94.exists_ribbonGraph_category
+MATCH Turaev94.RibbonGraphs.ribbonGraph_word_presentation
+MATCH Turaev94.exists_ribbonGraph_operator
+MATCH Turaev94.RibbonGraphs.ribbonTangle_word_presentation
+MATCH Turaev94.evalWord_eq_of_wordEquiv
+MATCH Turaev94.ModularCategory.exists_unique_surgery_evaluation
+STMT_CHECK: PASS (16)
+
+Lake and Lean
+lake build Turaev94
+✔ [6897/6929] Built Turaev94.Providers.ModularSemisimpleVerlinde (580ms)
+✔ [6899/6929] Built Turaev94.Providers.KirbyInvariance (581ms)
+✔ [6901/6929] Built Turaev94.Providers.HopfDrinfeld (565ms)
+✔ [6903/6929] Built Turaev94.Providers.RibbonCategoryStructure (582ms)
+✔ [6905/6929] Built Turaev94.Providers.ModularUnits (565ms)
+✔ [6907/6929] Built Turaev94.Providers.RibbonGraphCompleteness (565ms)
+✔ [6909/6929] Built Turaev94.Providers.RibbonWordEvaluation (565ms)
+✔ [6911/6929] Built Turaev94.Providers.RibbonTangleCompleteness (561ms)
+✔ [6913/6929] Built Turaev94.Providers.RibbonOperator (561ms)
+✔ [6915/6929] Built Turaev94.Providers.HopfRepRibbon (584ms)
+✔ [6917/6929] Built Turaev94.Providers.ModularGroup (340ms)
+✔ [6919/6929] Built Turaev94.Providers.HopfQuasimodular (329ms)
+✔ [6921/6929] Built Turaev94.Providers.HopfModular (327ms)
+✔ [6923/6929] Built Turaev94.Providers.HopfYangBaxter (337ms)
+✔ [6925/6929] Built Turaev94.Providers.SurgeryNormalization (337ms)
+✔ [6926/6929] Built Turaev94.Providers.ModularVerlinde (330ms)
+Build completed successfully (6929 jobs).
+
+lake build
+⚠ [6930/6972] Built Frozen.ModularSemisimpleVerlinde (4.1s)
+warning: Frozen/ModularSemisimpleVerlinde.lean:30:8: declaration uses `sorry`
+⚠ [6932/6972] Built Frozen.HopfDrinfeld (4.1s)
+warning: Frozen/HopfDrinfeld.lean:23:8: declaration uses `sorry`
+⚠ [6934/6972] Built Frozen.ModularUnits (4.1s)
+warning: Frozen/ModularUnits.lean:30:8: declaration uses `sorry`
+⚠ [6936/6972] Built Frozen.RibbonGraphCompleteness (4.1s)
+warning: Frozen/RibbonGraphCompleteness.lean:24:8: declaration uses `sorry`
+⚠ [6937/6972] Built Frozen.RibbonWordEvaluation (4.1s)
+warning: Frozen/RibbonWordEvaluation.lean:23:8: declaration uses `sorry`
+⚠ [6939/6972] Built Frozen.RibbonTangleCompleteness (4.1s)
+warning: Frozen/RibbonTangleCompleteness.lean:25:8: declaration uses `sorry`
+⚠ [6949/6972] Built Frozen.RibbonCategoryStructure (4.2s)
+warning: Frozen/RibbonCategoryStructure.lean:27:8: declaration uses `sorry`
+⚠ [6952/6972] Built Frozen.RibbonOperator (4.2s)
+warning: Frozen/RibbonOperator.lean:28:8: declaration uses `sorry`
+⚠ [6956/6972] Built Frozen.KirbyInvariance (4.3s)
+warning: Frozen/KirbyInvariance.lean:23:8: declaration uses `sorry`
+⚠ [6958/6972] Built Frozen.HopfRepRibbon (4.3s)
+warning: Frozen/HopfRepRibbon.lean:26:8: declaration uses `sorry`
+⚠ [6960/6972] Built Frozen.ModularGroup (1.6s)
+warning: Frozen/ModularGroup.lean:32:8: declaration uses `sorry`
+⚠ [6962/6972] Built Frozen.HopfQuasimodular (1.6s)
+warning: Frozen/HopfQuasimodular.lean:24:8: declaration uses `sorry`
+⚠ [6964/6972] Built Frozen.HopfYangBaxter (1.7s)
+warning: Frozen/HopfYangBaxter.lean:21:8: declaration uses `sorry`
+⚠ [6966/6972] Built Frozen.SurgeryNormalization (1.8s)
+warning: Frozen/SurgeryNormalization.lean:23:8: declaration uses `sorry`
+⚠ [6968/6972] Built Frozen.ModularVerlinde (1.7s)
+warning: Frozen/ModularVerlinde.lean:30:8: declaration uses `sorry`
+⚠ [6970/6972] Built Frozen.HopfModular (1.8s)
+warning: Frozen/HopfModular.lean:24:8: declaration uses `sorry`
+Build completed successfully (6972 jobs).
+
+Independent warning-as-error elaboration of Turaev94.lean and Turaev94/**/*.lean (39 production modules and 16 provider reservations): lean -DwarningAsError=true FILE, exit 0 on all 55 files, no diagnostic output.
+
+Guards
+FROZEN-ANCHOR GUARD OK
+check_lean_modules: PASS (71 Lean files, 0 comparator configurations)
+check_duplicate_names: PASSED (71 files)
+STATIC_CHECKS: PASS (71 files; full bootstrap scan using manifest draft paths and the external static_checks.scan)
+STATIC_CHECKS: PASS (static_checks.py --config scripts/guards/guards.json --base TREE)
+The temporary Git tree for --base consisted of the approved revision plus the new manifest and updated guard configuration only. Its index and object store were in a temporary directory. No Git commit was created and no entry was staged in the project index. The approved revision itself predates this manifest.
+Disposable quarantine negative controls: the guard rejected a root importing a draft, a provider importing another draft, and an ordinary module importing a draft provider.
+axiom_check.py, explicit 39-module production list, standard allowed axioms: AXIOM_CHECK: PASS (1992)
+axiom_check.py, explicit 55-module list including the 16 declaration-free providers, standard allowed axioms: AXIOM_CHECK: PASS (1992)
+
+Graph validation
+proof_depgraph.py --db DEPGRAPH.md --manifest DEPGRAPH_COVERAGE.md --source-root . --require-complete-coverage --require-initial-lean-status --require-all-reachable --write-dashboard
+dashboard: updated
+Same options with --check: exit 0, no diagnostic output.
+16 anchors, 10 roots, 213 nodes, 542 edges, 213 reachable nodes.
+1067 coverage items, 818 mapped, 249 excluded. Every nonblank line of the five pinned files falls within at least one inventory locator. Zero uncovered nodes and zero nodes outside the root closure.
+15 dependency leaves, 7 external boundaries, 0 standing-assumption leaves, 4 alternative route nodes, 22 explicit source gaps. All topology and coverage records are proposed; review is pending.
+
+Local policy and file checks
+DRAFT_ANCHORS: 16 (the Frozen/*.lean paths listed below)
+UNREGISTERED_SORRIES: 0
+DRAFT_IMPORT_VIOLATIONS: 0
+SEALED_THIS_TURN: 0
+test ! -e .probes: exit 0. git diff --check: exit 0.
+
+Created project paths (relative to the package root above)
+DEPGRAPH.md
+DEPGRAPH_COVERAGE.md
+Frozen/HopfDrinfeld.lean
+Frozen/HopfModular.lean
+Frozen/HopfQuasimodular.lean
+Frozen/HopfRepRibbon.lean
+Frozen/HopfYangBaxter.lean
+Frozen/KirbyInvariance.lean
+Frozen/ModularGroup.lean
+Frozen/ModularSemisimpleVerlinde.lean
+Frozen/ModularUnits.lean
+Frozen/ModularVerlinde.lean
+Frozen/RibbonCategoryStructure.lean
+Frozen/RibbonGraphCompleteness.lean
+Frozen/RibbonOperator.lean
+Frozen/RibbonTangleCompleteness.lean
+Frozen/RibbonWordEvaluation.lean
+Frozen/SurgeryNormalization.lean
+Turaev94/Providers/HopfDrinfeld.lean
+Turaev94/Providers/HopfModular.lean
+Turaev94/Providers/HopfQuasimodular.lean
+Turaev94/Providers/HopfRepRibbon.lean
+Turaev94/Providers/HopfYangBaxter.lean
+Turaev94/Providers/KirbyInvariance.lean
+Turaev94/Providers/ModularGroup.lean
+Turaev94/Providers/ModularSemisimpleVerlinde.lean
+Turaev94/Providers/ModularUnits.lean
+Turaev94/Providers/ModularVerlinde.lean
+Turaev94/Providers/RibbonCategoryStructure.lean
+Turaev94/Providers/RibbonGraphCompleteness.lean
+Turaev94/Providers/RibbonOperator.lean
+Turaev94/Providers/RibbonTangleCompleteness.lean
+Turaev94/Providers/RibbonWordEvaluation.lean
+Turaev94/Providers/SurgeryNormalization.lean
+approvals/stage1-approval.json
+docs/stage1-freeze-checks.txt
+frozen-anchors.json
+
+Modified existing paths
+AGENTS.md
+lakefile.toml
+scripts/guards/guards.json
+
+External filing outstanding
+Requested path /Users/cyw6130/Unipat/lean-quantum-topology-campaign/approvals/stage1-approval.json falls outside the allowed write roots in this session. The durable local record is approvals/stage1-approval.json (SHA-256 e88861454c3c6eb5a2aea054893eaa9e586d18110fd25db2a5f57f0e4d75c209).

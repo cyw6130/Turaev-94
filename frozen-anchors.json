@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "seal_limits": {
+    "max_body_lines": 3,
+    "max_body_bytes": 240
+  },
+  "anchors": [
+    {
+      "id": "RibbonCategoryStructure.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#RibbonCategoryStructure",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch1.md:595-621,1037-1085; I.1.3、I.2.2–2.3，讲义 §3.2，作者裁定 A1"
+      },
+      "contract": {
+        "id": "RibbonCategoryStructure",
+        "version": "1"
+      },
+      "path": "Frozen/RibbonCategoryStructure.lean",
+      "export": "Turaev94.exists_ribbonGraph_category",
+      "implementation": {
+        "module": "Turaev94.Providers.RibbonCategoryStructure",
+        "export": "Turaev94.Providers.RibbonCategoryStructure.result"
+      },
+      "split_policy": {
+        "source_group": "RibbonCategoryStructure",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#RibbonCategoryStructure"
+      },
+      "abi_sha256": "f622e7f928ef6b52a3a667a8ca6ced8852308c9deeaa94c7e45fe77d63f67b7f",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "f5e56b0784c5af4ff3bb615ab29b42263ba04c9c2c223eb51e1718f73269d1ce",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "RibbonGraphCompleteness.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#RibbonGraphCompleteness",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch1.md:1482-1512,1623-1625,2295-2336; I.3.1.1、I.3.4、I.4.2–4.3 及 I.4 的完备性论证，讲义 §3.2–3.4、§5"
+      },
+      "contract": {
+        "id": "RibbonGraphCompleteness",
+        "version": "1"
+      },
+      "path": "Frozen/RibbonGraphCompleteness.lean",
+      "export": "Turaev94.RibbonGraphs.ribbonGraph_word_presentation",
+      "implementation": {
+        "module": "Turaev94.Providers.RibbonGraphCompleteness",
+        "export": "Turaev94.Providers.RibbonGraphCompleteness.result"
+      },
+      "split_policy": {
+        "source_group": "RibbonGraphCompleteness",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#RibbonGraphCompleteness"
+      },
+      "abi_sha256": "9ec3d89365167d1b787e78fe491b9c0f304ce87a699a4bd49f4590fa2d59bbef",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "f4ab585fd47c432fc10a8780c38efdba37b8361158e88388653981bf9ae1e8a9",
+      "suffix_sha256": "4bb09cd7832134518c5ac7b78106499e0754ac6e285d2eff8447e79a22721e4a",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "RibbonTangleCompleteness.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#RibbonTangleCompleteness",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch1.md:1482-1512,1568-1570,1886-2293; I.3.1.1、I.3.3、I.4，讲义 §3.2–3.4、§5"
+      },
+      "contract": {
+        "id": "RibbonTangleCompleteness",
+        "version": "1"
+      },
+      "path": "Frozen/RibbonTangleCompleteness.lean",
+      "export": "Turaev94.RibbonGraphs.ribbonTangle_word_presentation",
+      "implementation": {
+        "module": "Turaev94.Providers.RibbonTangleCompleteness",
+        "export": "Turaev94.Providers.RibbonTangleCompleteness.result"
+      },
+      "split_policy": {
+        "source_group": "RibbonTangleCompleteness",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#RibbonTangleCompleteness"
+      },
+      "abi_sha256": "39d07971c5260ab318354ddd4e96cebb1cf6cbd289ff15b79314234c233bd2ad",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "05f9255b598d76f8d28e32435ee7dd4e9c90ea503daeaebf924e95247d7e551c",
+      "suffix_sha256": "4bb09cd7832134518c5ac7b78106499e0754ac6e285d2eff8447e79a22721e4a",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "RibbonWordEvaluation.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#RibbonWordEvaluation",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch1.md:1514-1568,1627-1884; I.3.2–3.5，(3.2.a)–(3.2.h)，图 I.3.1 与 I.3.2，讲义 §3.4"
+      },
+      "contract": {
+        "id": "RibbonWordEvaluation",
+        "version": "1"
+      },
+      "path": "Frozen/RibbonWordEvaluation.lean",
+      "export": "Turaev94.evalWord_eq_of_wordEquiv",
+      "implementation": {
+        "module": "Turaev94.Providers.RibbonWordEvaluation",
+        "export": "Turaev94.Providers.RibbonWordEvaluation.result"
+      },
+      "split_policy": {
+        "source_group": "RibbonWordEvaluation",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#RibbonWordEvaluation"
+      },
+      "abi_sha256": "ec3a379a6c63f8862ea2bd1811342d131082963fed3db4e2cbd53b154a25f87e",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "f08560e490de99ca6fbb933a409beec6d14b8bfe324e6f825740d47fda3870a8",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "RibbonOperator.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#RibbonOperator",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch1.md:1069-1085,1089-1145,1627-1884; I.2.2–2.5、I.3–4，讲义 §3.2–3.4、§5，作者裁定 A1、A2"
+      },
+      "contract": {
+        "id": "RibbonOperator",
+        "version": "1"
+      },
+      "path": "Frozen/RibbonOperator.lean",
+      "export": "Turaev94.exists_ribbonGraph_operator",
+      "implementation": {
+        "module": "Turaev94.Providers.RibbonOperator",
+        "export": "Turaev94.Providers.RibbonOperator.result"
+      },
+      "split_policy": {
+        "source_group": "RibbonOperator",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#RibbonOperator"
+      },
+      "abi_sha256": "65e4f036571fc8b7c8b9beb1d94594729bcfc0f17ed6e7d4cf11204b295c8e6a",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "88fb2c0164137866c08cc6d5b26bcdc3eddfb6c22c37ef9c212ef8399946bb8b",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "ModularUnits.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#ModularUnits",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch2.md:126-149,374-406,424-442; II.1.4–1.6、II.3.2，讲义 §6"
+      },
+      "contract": {
+        "id": "ModularUnits",
+        "version": "1"
+      },
+      "path": "Frozen/ModularUnits.lean",
+      "export": "Turaev94.ModularCategory.isUnit_anomaly_and_globalDimension",
+      "implementation": {
+        "module": "Turaev94.Providers.ModularUnits",
+        "export": "Turaev94.Providers.ModularUnits.result"
+      },
+      "split_policy": {
+        "source_group": "ModularUnits",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#ModularUnits"
+      },
+      "abi_sha256": "ebc94c7124ca697b26fe26d3242063481648932f8f0747252f08f7623a394c92",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "42c903b4b3c7d0fb619c5a1626f14a937bbb317c88b7aaf392920a67b4cbc8a7",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "SurgeryNormalization.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#SurgeryNormalization",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch2.md:184-209,242-261; II.2.2–2.3、II.3.2，讲义 §6"
+      },
+      "contract": {
+        "id": "SurgeryNormalization",
+        "version": "1"
+      },
+      "path": "Frozen/SurgeryNormalization.lean",
+      "export": "Turaev94.ModularCategory.exists_unique_surgery_evaluation",
+      "implementation": {
+        "module": "Turaev94.Providers.SurgeryNormalization",
+        "export": "Turaev94.Providers.SurgeryNormalization.result"
+      },
+      "split_policy": {
+        "source_group": "SurgeryNormalization",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#SurgeryNormalization"
+      },
+      "abi_sha256": "e14f04d41f4c23b4cfea7ec1087356f0f0c48e28192b9cdd30116304721a1cb1",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "ec7e3359e42ffeffb1491a1e340684864edfbeafa5ea17e5bb1ac435322e4639",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "KirbyInvariance.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#KirbyInvariance",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch2.md:184-210,242-267,324-453; II.2.2.1–2、II.2.3.1–2、II.3.1 与图 II.3.1，讲义 §2.3、§6"
+      },
+      "contract": {
+        "id": "KirbyInvariance",
+        "version": "1"
+      },
+      "path": "Frozen/KirbyInvariance.lean",
+      "export": "Turaev94.ModularCategory.exists_unique_kirby_invariant",
+      "implementation": {
+        "module": "Turaev94.Providers.KirbyInvariance",
+        "export": "Turaev94.Providers.KirbyInvariance.result"
+      },
+      "split_policy": {
+        "source_group": "KirbyInvariance",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#KirbyInvariance"
+      },
+      "abi_sha256": "1177b94f80f6dba14ec4dd33ccadaf55170fa6a1d6bf63c6d4dfce73cc688ce5",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "8ecfe94819d971dcbbc91966db3f3e6aa02f73efcf0c19dbf23f022fc0b03380",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "ModularGroup.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#ModularGroup",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch2.md:638-702; II.3.8–3.9，讲义 §6"
+      },
+      "contract": {
+        "id": "ModularGroup",
+        "version": "1"
+      },
+      "path": "Frozen/ModularGroup.lean",
+      "export": "Turaev94.ModularCategory.exists_projective_representation",
+      "implementation": {
+        "module": "Turaev94.Providers.ModularGroup",
+        "export": "Turaev94.Providers.ModularGroup.result"
+      },
+      "split_policy": {
+        "source_group": "ModularGroup",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#ModularGroup"
+      },
+      "abi_sha256": "af4d9a0ec6be23d5469a70a5cc19d3fb2684ae6742cec3ea33d99c9318350b64",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "a6b2aa74c0cf8cd2cfe9afffd589319d9f304363b56b142a3bdaff5a65662fe7",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "ModularSemisimpleVerlinde.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#ModularSemisimpleVerlinde",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch2.md:726-761,840-843,902-959; II.4.1–4.2、定理 II.4.5.1，讲义 §6"
+      },
+      "contract": {
+        "id": "ModularSemisimpleVerlinde",
+        "version": "1"
+      },
+      "path": "Frozen/ModularSemisimpleVerlinde.lean",
+      "export": "Turaev94.SemisimpleCategory.verlinde_moore_seiberg",
+      "implementation": {
+        "module": "Turaev94.Providers.ModularSemisimpleVerlinde",
+        "export": "Turaev94.Providers.ModularSemisimpleVerlinde.result"
+      },
+      "split_policy": {
+        "source_group": "ModularSemisimpleVerlinde",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#ModularSemisimpleVerlinde"
+      },
+      "abi_sha256": "6477dcccf56cca109b4a2e3f8b06bb1f76af7c0ce84a9e99d0c328a8a5d424c3",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "5310f327a7588abb2c3a0eec3426ef83c4ace8e96e3cf6ac7d9120518fe2a1ac",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "ModularVerlinde.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#ModularVerlinde",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch2.md:902-964; 定理 II.4.5.2、II.4.2，讲义 §6"
+      },
+      "contract": {
+        "id": "ModularVerlinde",
+        "version": "1"
+      },
+      "path": "Frozen/ModularVerlinde.lean",
+      "export": "Turaev94.ModularCategory.verlinde",
+      "implementation": {
+        "module": "Turaev94.Providers.ModularVerlinde",
+        "export": "Turaev94.Providers.ModularVerlinde.result"
+      },
+      "split_policy": {
+        "source_group": "ModularVerlinde",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#ModularVerlinde"
+      },
+      "abi_sha256": "52706e78bb9c7de131a59bc180b4f666d37584f77e16b53499434579c39719db",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "cc8d54da17a1be6c292a4664aa336647d0f1a2aa66c5d534aa343eec38127c99",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "HopfYangBaxter.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#HopfYangBaxter",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch11.md:113-145; XI.2.1，讲义 §4（第 477–481 行）"
+      },
+      "contract": {
+        "id": "HopfYangBaxter",
+        "version": "1"
+      },
+      "path": "Frozen/HopfYangBaxter.lean",
+      "export": "Turaev94.QuasitriangularHopfAlgebra.yang_baxter",
+      "implementation": {
+        "module": "Turaev94.Providers.HopfYangBaxter",
+        "export": "Turaev94.Providers.HopfYangBaxter.result"
+      },
+      "split_policy": {
+        "source_group": "HopfYangBaxter",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#HopfYangBaxter"
+      },
+      "abi_sha256": "a2bbcf09e381c2cfb729659d58da09e9d9e176db68faedf3a1a358ce22413387",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "b3a8a6a1eac77c2553c123cbae2a3ec7cfdc372e4282b5a58ecdceb9e1d96dd3",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "HopfDrinfeld.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#HopfDrinfeld",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch11.md:209-238; XI.2.2，(2.2.a)–(2.2.c)，讲义 §4、§7"
+      },
+      "contract": {
+        "id": "HopfDrinfeld",
+        "version": "1"
+      },
+      "path": "Frozen/HopfDrinfeld.lean",
+      "export": "Turaev94.QuasitriangularHopfAlgebra.exists_drinfeldUnit",
+      "implementation": {
+        "module": "Turaev94.Providers.HopfDrinfeld",
+        "export": "Turaev94.Providers.HopfDrinfeld.result"
+      },
+      "split_policy": {
+        "source_group": "HopfDrinfeld",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#HopfDrinfeld"
+      },
+      "abi_sha256": "c356289774adf3bc3a967a69000be4727fca8c03da275a21fd17785bbf011d58",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "badb9ecb953ccc457d2913f2e05376c085869079bef8adccbcba722cfd75951c",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "HopfRepRibbon.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#HopfRepRibbon",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch11.md:51-103,239-287,301-348; XI.1.3、XI.2.3、XI.3.1–3.3，讲义 §4、§7"
+      },
+      "contract": {
+        "id": "HopfRepRibbon",
+        "version": "1"
+      },
+      "path": "Frozen/HopfRepRibbon.lean",
+      "export": "Turaev94.RibbonHopfAlgebra.exists_ribbon_rep",
+      "implementation": {
+        "module": "Turaev94.Providers.HopfRepRibbon",
+        "export": "Turaev94.Providers.HopfRepRibbon.result"
+      },
+      "split_policy": {
+        "source_group": "HopfRepRibbon",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#HopfRepRibbon"
+      },
+      "abi_sha256": "7ee6ddb49e57d81a6471b84f77c90e4b1665b14d323a1ac18bf05abae981e394",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "24fe371ce13264924ca943fc3904a06f2d49b5e9783c7a1387707043400a44d4",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "HopfQuasimodular.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#HopfQuasimodular",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch11.md:385-413,419-437; XI.4.1、引理 XI.4.3.2，讲义 §7"
+      },
+      "contract": {
+        "id": "HopfQuasimodular",
+        "version": "1"
+      },
+      "path": "Frozen/HopfQuasimodular.lean",
+      "export": "Turaev94.QuasimodularCategory.exists_modular_quotient",
+      "implementation": {
+        "module": "Turaev94.Providers.HopfQuasimodular",
+        "export": "Turaev94.Providers.HopfQuasimodular.result"
+      },
+      "split_policy": {
+        "source_group": "HopfQuasimodular",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#HopfQuasimodular"
+      },
+      "abi_sha256": "87bd861f28691ed99c85a66e4d8ba8a3f8ce8ec0d42acdce91ca9c2b3c4fee4c",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "c0d9093b9fea3b73765a85e4e48d762872c40856914e4fc17c67a375e7c7e550",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "HopfModular.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Yuwen Chen",
+        "approved_at": "2026-12-03",
+        "approval_ref": "approvals/stage1-approval.json#HopfModular",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "586b11200641c44c736662def92d058b87a1fde0",
+        "range": "sources/turaev94_ch11.md:441-487; XI.5.2、XI.5.3.1、定理 XI.5.3.2，讲义 §7"
+      },
+      "contract": {
+        "id": "HopfModular",
+        "version": "1"
+      },
+      "path": "Frozen/HopfModular.lean",
+      "export": "Turaev94.ModularHopfAlgebra.exists_quasimodular_rep",
+      "implementation": {
+        "module": "Turaev94.Providers.HopfModular",
+        "export": "Turaev94.Providers.HopfModular.result"
+      },
+      "split_policy": {
+        "source_group": "HopfModular",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "approvals/stage1-approval.json#HopfModular"
+      },
+      "abi_sha256": "ee558d86c931138960d22ccacb9b7b6e0c6fc1dfe1b01df4b5f77f4c4c2021d2",
+      "definition_closure": [],
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "07011652ca363813ea1fbdc3b8b32477ebb1d84bd125d651f6d1e0c7ec2da77a",
+      "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    }
+  ]
+}
