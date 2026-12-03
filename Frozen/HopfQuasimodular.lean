@@ -38,7 +38,7 @@ theorem QuasimodularCategory.exists_modular_quotient {K C I : Type*} [CommRing K
         (∀ i, F.obj i = π.obj (Q.obj i)) ∧ F.unitColor = Q.unitColor ∧ F.dual = Q.dual ∧
         (Nontrivial K → ∀ i j, Nonempty (F.obj i ≅ F.obj j) → i = j) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.HopfQuasimodular.result Q
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

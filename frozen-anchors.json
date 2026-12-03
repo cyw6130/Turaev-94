@@ -150,7 +150,7 @@
       },
       "abi_sha256": "ec3a379a6c63f8862ea2bd1811342d131082963fed3db4e2cbd53b154a25f87e",
       "definition_closure": [],
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "f08560e490de99ca6fbb933a409beec6d14b8bfe324e6f825740d47fda3870a8",
       "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
       "draft_allowlist": {
@@ -378,7 +378,7 @@
       },
       "abi_sha256": "6477dcccf56cca109b4a2e3f8b06bb1f76af7c0ce84a9e99d0c328a8a5d424c3",
       "definition_closure": [],
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "5310f327a7588abb2c3a0eec3426ef83c4ace8e96e3cf6ac7d9120518fe2a1ac",
       "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
       "draft_allowlist": {
@@ -454,7 +454,7 @@
       },
       "abi_sha256": "a2bbcf09e381c2cfb729659d58da09e9d9e176db68faedf3a1a358ce22413387",
       "definition_closure": [],
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "b3a8a6a1eac77c2553c123cbae2a3ec7cfdc372e4282b5a58ecdceb9e1d96dd3",
       "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
       "draft_allowlist": {
@@ -492,7 +492,7 @@
       },
       "abi_sha256": "c356289774adf3bc3a967a69000be4727fca8c03da275a21fd17785bbf011d58",
       "definition_closure": [],
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "badb9ecb953ccc457d2913f2e05376c085869079bef8adccbcba722cfd75951c",
       "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
       "draft_allowlist": {
@@ -568,7 +568,7 @@
       },
       "abi_sha256": "87bd861f28691ed99c85a66e4d8ba8a3f8ce8ec0d42acdce91ca9c2b3c4fee4c",
       "definition_closure": [],
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "c0d9093b9fea3b73765a85e4e48d762872c40856914e4fc17c67a375e7c7e550",
       "suffix_sha256": "a18c24502f371ce8f9332eceab564047059d38c481479f119f9960d4a71f647d",
       "draft_allowlist": {

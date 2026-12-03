@@ -17,6 +17,14 @@ public import Turaev94.KirbyCalculus.SurgeryPair
 public import Turaev94.ModularCategories.Basic
 public import Turaev94.ModularCategories.Fusion
 public import Turaev94.ModularCategories.Multiplicity
+public import Turaev94.ModularCategories.MultiplicityProofs.Composition
+public import Turaev94.ModularCategories.MultiplicityProofs.DimensionVector
+public import Turaev94.ModularCategories.MultiplicityProofs.HopfMultiplicity
+public import Turaev94.ModularCategories.MultiplicityProofs.HopfOperator
+public import Turaev94.ModularCategories.MultiplicityProofs.ModularSchur
+public import Turaev94.ModularCategories.MultiplicityProofs.PartialTrace
+public import Turaev94.ModularCategories.MultiplicityProofs.Schur
+public import Turaev94.ModularCategories.MultiplicityProofs.TracePairing
 public import Turaev94.RibbonCategories.Basic
 public import Turaev94.RibbonGraphs.Bend
 public import Turaev94.RibbonGraphs.Category
@@ -39,9 +47,24 @@ public import Turaev94.RibbonGraphs.Stacking
 public import Turaev94.RibbonGraphs.Surface
 public import Turaev94.RibbonGraphs.Twist
 public import Turaev94.RibbonGraphs.Vertical
+public import Turaev94.RibbonGraphs.WordEvalProofs.Coupons
+public import Turaev94.RibbonGraphs.WordEvalProofs.Duality
+public import Turaev94.RibbonGraphs.WordEvalProofs.Elementary
+public import Turaev94.RibbonGraphs.WordEvalProofs.Fundamental
+public import Turaev94.RibbonGraphs.WordEvalProofs.Monoidal
+public import Turaev94.RibbonGraphs.WordEvalProofs.Signed
 public import Turaev94.RibbonHopf.Basic
+public import Turaev94.RibbonHopf.DrinfeldProofs.Antipode
+public import Turaev94.RibbonHopf.DrinfeldProofs.Coproduct
+public import Turaev94.RibbonHopf.DrinfeldProofs.Expansion
+public import Turaev94.RibbonHopf.DrinfeldProofs.Square
+public import Turaev94.RibbonHopf.DrinfeldProofs.Unit
+public import Turaev94.RibbonHopf.DrinfeldProofs.YangBaxter
 public import Turaev94.RibbonHopf.Purification
 public import Turaev94.RibbonHopf.Quasimodular
+public import Turaev94.RibbonHopf.QuotientProofs.Colors
+public import Turaev94.RibbonHopf.QuotientProofs.Ribbon
+public import Turaev94.RibbonHopf.QuotientProofs.TraceIdeal
 public import Turaev94.RibbonHopf.Representation
 
 /-!

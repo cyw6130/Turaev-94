@@ -25,7 +25,7 @@ theorem evalWord_eq_of_wordEquiv {C : Type*} [Category* C] [MonoidalCategory C]
     {s t : List (SignedColor C)} {f g : RibbonWord s t} (h : WordEquiv true f g) :
     evalWord f = evalWord g :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.RibbonWordEvaluation.result h
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

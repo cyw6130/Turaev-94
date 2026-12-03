@@ -32,7 +32,7 @@ theorem SemisimpleCategory.verlinde_moore_seiberg (F : SemisimpleCategory K C I)
       ∀ i j r, (F.dimensionVector (F.obj i ⊗ F.obj j)).sum (fun k a ↦ a * F.hopfLinkMatrix k r) =
         (d r).inv * F.hopfLinkMatrix i r * F.hopfLinkMatrix j r :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.ModularSemisimpleVerlinde.result F
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

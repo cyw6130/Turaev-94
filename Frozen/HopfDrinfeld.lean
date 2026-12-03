@@ -28,7 +28,7 @@ theorem QuasitriangularHopfAlgebra.exists_drinfeldUnit {K A : Type*} [CommRing K
       (∀ a : A, HopfAlgebra.antipode K (HopfAlgebra.antipode K a) = u.val * a * u.inv) ∧
       Function.Bijective (HopfAlgebra.antipode K : A →ₗ[K] A) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.HopfDrinfeld.result Q
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

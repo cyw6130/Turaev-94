@@ -24,7 +24,7 @@ theorem QuasitriangularHopfAlgebra.yang_baxter {K A : Type*} [CommRing K] [Ring 
     TensorLeg.leg12 K A r * TensorLeg.leg13 K A r * TensorLeg.leg23 K A r =
       TensorLeg.leg23 K A r * TensorLeg.leg13 K A r * TensorLeg.leg12 K A r :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.HopfYangBaxter.result Q
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
