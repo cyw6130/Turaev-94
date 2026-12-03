@@ -31,7 +31,7 @@ theorem ModularCategory.exists_unique_surgery_evaluation {K C I : Type*} [CommRi
         ((Δ ^ d.signature * D ^ (-d.signature - (m : ℤ) - 1) : Kˣ) : K) *
           d.kirbySum F.toTuraevFamily.toTuraevColors :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.SurgeryNormalization.result F rank
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

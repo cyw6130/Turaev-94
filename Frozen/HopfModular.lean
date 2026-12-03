@@ -39,7 +39,7 @@ theorem ModularHopfAlgebra.exists_quasimodular_rep {K A I : Type*} [CommRing K] 
       ∃ Q : QuasimodularCategory K C I,
         (∀ i, Q.obj i = D.color i) ∧ Q.unitColor = D.unitColor :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.HopfModular.result D
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

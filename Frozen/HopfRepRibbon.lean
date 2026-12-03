@@ -39,7 +39,7 @@ theorem RibbonHopfAlgebra.exists_ribbon_rep {K A : Type*} [CommRing K] [Ring A]
       ∀ (X : C) (f : X ⟶ X), ribbonTrace f =
         H.quantumTrace f.hom.hom • 𝟙 (𝟙_ C) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.HopfRepRibbon.result H
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

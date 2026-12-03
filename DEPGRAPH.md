@@ -7,7 +7,7 @@ CONVENTIONS: First-edition figure, direction and composition conventions. Smooth
 STANDING_ASSUMPTIONS: -
 EXTERNAL_POLICY: For each result invoked outside the five pinned sources, identify what is consumed and its use site. Local ring, category, rank and coloring hypotheses remain quantified within their statements. An argument missing from the supplied text is recorded at the bridge where it is needed.
 FROZEN_ANCHORS: RibbonCategoryStructure, RibbonGraphCompleteness, RibbonTangleCompleteness, RibbonWordEvaluation, RibbonOperator, ModularUnits, SurgeryNormalization, KirbyInvariance, ModularGroup, ModularSemisimpleVerlinde, ModularVerlinde, HopfYangBaxter, HopfDrinfeld, HopfRepRibbon, HopfQuasimodular, HopfModular
-FROZEN_MANIFEST: frozen-anchors.json | sha256:48c4e727bfd092200cc39b85fe24b582cfc7c498385df8db69b4e282d3107e32
+FROZEN_MANIFEST: frozen-anchors.json | sha256:0e1f177531684c911fe053c5784354ff0fcd3f29bc91362c7275493d40a0051d
 WRITER: codex-writer-s1
 GLOBAL_REVIEWER: codex-global-reviewer-01a23cabaf
 GLOBAL_REVIEW_REF: docs/reviews/depgraph-global-review-r2.md
@@ -2824,8 +2824,8 @@ EDGE: II.1.4#hopf-route | sources/turaev94_ch2.md#II.1.4-S-symmetry@L89-L89 | Th
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.TuraevColors.hopfLinkMatrix_symm, Turaev94.TuraevColors.hopfLinkMatrix_unitColor_left
 LEAN_NOTE: -
 NOTE: -
 
@@ -2852,8 +2852,8 @@ EDGE: I.1.5 | sources/turaev94_ch2.md#II.1.4-unit-row@L89-L92 | The trace of the
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.TuraevColors.hopfLinkMatrix_symm, Turaev94.TuraevColors.hopfLinkMatrix_unitColor_left
 LEAN_NOTE: -
 NOTE: -
 
@@ -3415,9 +3415,9 @@ EDGE: II.3.3#dual-twist | sources/turaev94_ch2.md#II.3.3-duality@L460-L464 | The
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.ModularCategory.dualityMatrix_commute_hopfLinkMatrix, Turaev94.ModularCategory.twistUnit_dual
+LEAN_NOTE: Wave 2 proves the simultaneous dual-color identity and twist identity for a modular family. The source node quantifies over simple colors in a ribbon category.
 NOTE: -
 
 NODE: II.3.3#dual-twist
@@ -3445,9 +3445,9 @@ EDGE: II.3.3#dual-morphism-route | sources/turaev94_ch2.md#II.3.3-dual-twist@L46
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: IN_PROGRESS
+LEAN_REF: Turaev94.ModularCategory.twistUnit_dual
+LEAN_NOTE: Wave 2 proves the scalar identity for a modular family, using invertibility of its color dimensions. The source node assumes only scalar twists and dual representatives.
 NOTE: -
 
 NODE: II.3.3#duality-compatibility-route
@@ -4128,8 +4128,8 @@ EDGE: II.1.4#transport | sources/turaev94_ch2.md#ModularUnits@L103-L103 | Transp
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.isUnit_anomaly_and_globalDimension
 LEAN_NOTE: -
 NOTE: -
 
@@ -4157,8 +4157,8 @@ EDGE: RibbonWordEvaluation | sources/turaev94_ch2.md#SurgeryNormalization-sliced
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.KirbyCalculus.SlicedSurgeryDiagram.kirbySum, Turaev94.KirbyCalculus.SlicedSurgeryDiagram.signature, Turaev94.Providers.SurgeryNormalization.result
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: II.2.2–2.3 describe evaluations of geometric links and graphs, and the lecture identifies the linking-matrix signature (paper:601-605). They give no separate theorem transporting the signature, slicing and sum to every member of the frozen sliced carrier.
 
@@ -4185,8 +4185,8 @@ EDGE: SurgeryNormalization#sliced-formula | sources/turaev94_ch2.md#SurgeryNorma
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.exists_unique_surgery_evaluation
 LEAN_NOTE: -
 NOTE: -
 
@@ -4333,8 +4333,8 @@ EDGE: II.3.2#anomaly-identities | sources/turaev94_ch2.md#II.3.8-S-square@L638-L
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.hopfLinkMatrix_sq
 LEAN_NOTE: -
 NOTE: -
 
@@ -4366,8 +4366,8 @@ EDGE: II.1.6 | sources/turaev94_ch2.md#II.3.8.1@L670-L676 | The twists contribut
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.hopfLinkMatrix_twist_mul, Turaev94.ModularCategory.framedUnknotSum_mul_anomaly, Turaev94.Providers.ModularGroup.result
 LEAN_NOTE: -
 NOTE: -
 
@@ -4399,8 +4399,8 @@ EDGE: II.1.6 | sources/turaev94_ch2.md#II.3.9-relators@L683-L691 | Each diagonal
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.Providers.ModularGroup.result
 LEAN_NOTE: -
 NOTE: -
 
@@ -4425,8 +4425,8 @@ ROUTE_FOR: -
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: EXTERNAL
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularPresentation.existsUnique_hom
 LEAN_NOTE: -
 NOTE: The presentation is invoked as known without an external bibliographic attribution in this passage.
 
@@ -4456,8 +4456,8 @@ EDGE: ModularUnits | sources/turaev94_ch2.md#ModularGroup@L691-L701 | The witnes
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.exists_projective_representation
 LEAN_NOTE: -
 NOTE: -
 
@@ -4686,8 +4686,8 @@ EDGE: I.2.8.2 | sources/turaev94_ch2.md#II.4.3-dimension-vector@L844-L846 | A pr
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.SemisimpleCategory.dimensionVector_apply, Turaev94.SemisimpleCategory.finite_support_colorMultiplicity, Turaev94.SemisimpleCategory.schurPairingEquiv, Turaev94/ModularCategories/ModularProofs/Fusion.lean:27 (moduleDim_congr), Turaev94/ModularCategories/ModularProofs/Fusion.lean:33 (moduleDim_dual)
 LEAN_NOTE: -
 NOTE: -
 
@@ -4894,8 +4894,8 @@ EDGE: II.4.2.1 | sources/turaev94_ch2.md#ModularVerlinde@L902-L905 | Finite proj
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.verlinde
 LEAN_NOTE: -
 NOTE: The local text supplies the statement up to its closing display delimiter, with no proof paragraph.
 
@@ -4921,8 +4921,8 @@ EDGE: II.1.4#dual-index | sources/turaev94_ch2.md#II.1.4-degenerate-scalars@L101
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.dual_dual, Turaev94.ModularCategory.dualityMatrix_sq, Turaev94.Providers.ModularVerlinde.result
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: the first-edition text moves from invertibility to distinct rows without discussing a trivial ground ring. It does not supply the vacuous scalar-equality reduction. This bridge preserves the existing scope of the frozen exports and does not infer an index bijection over the zero ring.
 
@@ -4947,8 +4947,8 @@ ROUTE_FOR: -
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularCategory.fusionMatrix_mul_hopfLinkMatrix_apply, Turaev94.ModularCategory.hopfLinkMatrix_sq, Turaev94.Providers.ModularVerlinde.result
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: The pinned Chapter II ends at the closing delimiter of (4.5.e). No proof or citation for this equality follows. A reviewer can compare the semisimple transform (4.5.d) and the orthogonality relation (3.8.a), but the extract does not establish which results the author uses at this step.
 
@@ -5028,8 +5028,8 @@ EDGE: XI.1.1 | sources/turaev94_ch11.md#XI.1.3@L53-L61 | Coassociativity and the
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.intertwinerEquiv, Turaev94.FiniteProjectiveRep.tensor, Turaev94.FiniteProjectiveRep.trivial, Turaev94.FiniteProjectiveRep.inducingData
 LEAN_NOTE: -
 NOTE: -
 
@@ -5054,9 +5054,9 @@ ROUTE_FOR: -
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.kernelEquiv_coevaluationTensor, Turaev94.FiniteProjectiveRep.sum_dual_apply_smul, dualTensorHom_comp_lTensor, dualTensorHom_comp_rTensor_dualMap
+LEAN_NOTE: Under the tensor-to-endomorphism equivalence the two transfers act by postcomposition and precomposition on the identity.
 NOTE: -
 
 NODE: XI.1.3#dual-action
@@ -5081,8 +5081,8 @@ EDGE: XI.1.1#anti | sources/turaev94_ch11.md#XI.1.3-dual-action@L63-L63 | Revers
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.dual, TauCeti.BialgebraModule.dualEquiv_smul_apply
 LEAN_NOTE: -
 NOTE: -
 
@@ -5110,8 +5110,8 @@ EDGE: XI.1.3#dual-action | sources/turaev94_ch11.md#XI.1.3.1-evaluation@L95-L100
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: TauCeti.BialgebraModule.dualEval, Turaev94.FiniteProjectiveRep.smul_coevaluationTensor, Turaev94.FiniteProjectiveRep.coevaluationMap
 LEAN_NOTE: -
 NOTE: -
 
@@ -5140,8 +5140,8 @@ EDGE: I.1.3 | sources/turaev94_ch11.md#XI.1.3.1@L93-L93 | The two contraction id
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.contragredientPairing, TauCeti.BialgebraModule.dualEval_tmul, Turaev94.FiniteProjectiveRep.coevaluationMap
 LEAN_NOTE: -
 NOTE: -
 
@@ -5358,8 +5358,8 @@ EDGE: XI.2.1 | sources/turaev94_ch11.md#XI.2.3-action@L239-L239 | Use the specif
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.crossing_tmul_sum
 LEAN_NOTE: -
 NOTE: -
 
@@ -5386,8 +5386,8 @@ EDGE: XI.2.1 | sources/turaev94_ch11.md#XI.2.3.1-intertwiner@L252-L255 | Use RΔ
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.crossing, Turaev94.FiniteProjectiveRep.crossingIso, Turaev94.FiniteProjectiveRep.braidedCategory
 LEAN_NOTE: -
 NOTE: -
 
@@ -5415,8 +5415,8 @@ EDGE: XI.1.3 | sources/turaev94_ch11.md#XI.2.3.1-hexagons@L281-L284 | The action
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.braidedCategory
 LEAN_NOTE: -
 NOTE: -
 
@@ -5443,8 +5443,8 @@ EDGE: XI.2.3.1#hexagons | sources/turaev94_ch11.md#XI.2.3.1@L257-L287 | Verify b
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.tensorEquiv_crossing, Turaev94.FiniteProjectiveRep.braidedCategory
 LEAN_NOTE: -
 NOTE: -
 
@@ -5470,8 +5470,8 @@ EDGE: XI.2.1 | sources/turaev94_ch11.md#XI.3.1@L301-L301 | The definition extend
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonHopfAlgebra, Turaev94.FiniteProjectiveRep.twistEquiv, Turaev94.FiniteProjectiveRep.balancedCategory
 LEAN_NOTE: -
 NOTE: Turaev uses v, not the inverse ribbon element used in some conventions.
 
@@ -5497,8 +5497,8 @@ EDGE: XI.2.3#action | sources/turaev94_ch11.md#XI.3.1-monodromy@L313-L313 | The 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.tensorEquiv_crossing_crossing
 LEAN_NOTE: -
 NOTE: -
 
@@ -5526,8 +5526,8 @@ EDGE: XI.3.1 | sources/turaev94_ch11.md#XI.3.1.1-self-dual@L315-L315 | Invokes s
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.ribbonCategory, TauCeti.RibbonCategory.coevaluation_comp_twist
 LEAN_NOTE: -
 NOTE: -
 
@@ -5555,8 +5555,8 @@ EDGE: XI.3.1.1#self-dual | sources/turaev94_ch11.md#XI.3.1.1@L315-L321 | The coe
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.twistEquiv, Turaev94.FiniteProjectiveRep.balancedCategory, Turaev94.FiniteProjectiveRep.ribbonCategory
 LEAN_NOTE: -
 NOTE: -
 
@@ -5585,8 +5585,8 @@ EDGE: I.1.4 | sources/turaev94_ch11.md#XI.3.2@L323-L327 | Combines the ingredien
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.contragredientPairing, Turaev94.FiniteProjectiveRep.ribbonCategory, Turaev94.Providers.HopfRepRibbon.result
 LEAN_NOTE: -
 NOTE: -
 
@@ -5613,8 +5613,8 @@ EDGE: I.1.7.1 | sources/turaev94_ch11.md#XI.3.3-ordinary-trace@L335-L338 | Uses 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94/RibbonHopf/RepProofs/Trace.lean:27 (projectiveTrace_eq_sum)
 LEAN_NOTE: -
 NOTE: -
 
@@ -5646,8 +5646,8 @@ EDGE: XI.1.3#canonical | sources/turaev94_ch11.md#XI.3.3@L341-L344 | Start with 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.ribbonTrace_eq_quantumTrace, Turaev94.RibbonHopfAlgebra.quantumTrace, Turaev94.RibbonHopfAlgebra.pivotalElement
 LEAN_NOTE: -
 NOTE: -
 
@@ -5676,8 +5676,8 @@ EDGE: HopfRepRibbon#two-sided-duality | sources/turaev94_ch11.md#HopfRepRibbon@L
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonHopfAlgebra.exists_ribbon_rep
 LEAN_NOTE: -
 NOTE: -
 
@@ -5872,8 +5872,8 @@ EDGE: XI.4.1 | sources/turaev94_ch11.md#XI.4.3-quasidomination@L419-L425 | The e
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.QuasidominatedBy, Turaev94.quasidominatedBy_iff_dominatedBy
 LEAN_NOTE: -
 NOTE: -
 
@@ -6071,8 +6071,8 @@ EDGE: XI.4.1#composition | sources/turaev94_ch11.md#XI.5.1-negligible@L443-L443 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.isNegligibleModule, Turaev94.ModularHopfAlgebra.isNegligibleMorphism_iff, Turaev94.isNegligibleMorphism_id_iff, Turaev94.negligibleIdeal
 LEAN_NOTE: -
 NOTE: Zero trace of id_Z alone is only a necessary condition. The equivalence phrased at paper:634 is weaker than XI.5.1.
 
@@ -6129,8 +6129,8 @@ EDGE: XI.1.3 | sources/turaev94_ch11.md#XI.5.3@L461-L461 | The ambient category 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularHopfAlgebra.QuasidominatedRep, Turaev94.FiniteProjectiveRep.intertwinerEquiv, Turaev94.ModularHopfAlgebra.quasidominates_iff
 LEAN_NOTE: -
 NOTE: -
 
@@ -6159,9 +6159,9 @@ EDGE: II.1.9.1 | sources/turaev94_ch11.md#XI.5.3.1-congruence@L471-L471 | Linear
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: TauCeti.MorphismIdeal.quotientFunctor_map_eq_iff, CategoryTheory.Functor.map_comp, Turaev94.RibbonQuotient.exactPairing, Turaev94.DominatedBy.rightDual
+LEAN_NOTE: The proof takes color resolutions into the trace quotient, where composition and the right adjoint mate act on equality classes.
 NOTE: -
 
 NODE: XI.5.3.1#dual
@@ -6189,8 +6189,8 @@ EDGE: II.1.9.1 | sources/turaev94_ch11.md#XI.5.3.1-dual@L473-L476 | Expand the d
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularHopfAlgebra.quasidominates_rightDual
 LEAN_NOTE: -
 NOTE: -
 
@@ -6220,8 +6220,8 @@ EDGE: XI.4.1#composition | sources/turaev94_ch11.md#XI.5.3.1-tensor@L487-L487 | 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularHopfAlgebra.tensor_colors_quasidominated, Turaev94.DominatedBy.tensor, Turaev94.ModularHopfAlgebra.quasidominated_isMonoidal
 LEAN_NOTE: -
 NOTE: -
 
@@ -6250,8 +6250,8 @@ EDGE: XI.5.3.1#tensor | sources/turaev94_ch11.md#XI.5.3.1@L480-L487 | Establish 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularHopfAlgebra.quasidominated_isMonoidal, Turaev94.ModularHopfAlgebra.quasidominates_rightDual, Turaev94.Providers.HopfModular.result
 LEAN_NOTE: -
 NOTE: -
 
@@ -6280,8 +6280,8 @@ EDGE: XI.3.3 | sources/turaev94_ch11.md#HopfModular-S@L465-L465 | The inherited 
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.quantumTrace_monodromy, Turaev94.RibbonSubcategory.ribbonTrace_hom, Turaev94.Providers.HopfModular.result
 LEAN_NOTE: -
 NOTE: -
 
@@ -6314,8 +6314,8 @@ EDGE: HopfModular#opposite-dual-closure | sources/turaev94_ch11.md#HopfModular@L
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.ModularHopfAlgebra.exists_quasimodular_rep
 LEAN_NOTE: -
 NOTE: -
 
@@ -6372,8 +6372,8 @@ EDGE: XI.5.3 | sources/turaev94_ch11.md#HopfModular-scalar-faithfulness@L465-L46
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.color_scalar_injective, Turaev94.Providers.HopfModular.result
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: XI.5.3.2 claims the remaining axioms directly. XI.5.1 asserts only scalar surjectivity. A repair is that k id_{Vᵢ}=0 forces kSᵢⱼ=0 for every j by tensoring and taking trace; multiplying that row by S⁻¹ gives k=0. This argument is absent from the cited proof.
 
@@ -6430,9 +6430,9 @@ EDGE: Lecture.4#pivotal-comparison | sources/paper_v2.tex#HopfRepRibbon-two-side
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.FiniteProjectiveRep.contragredientRightDual, Turaev94.FiniteProjectiveRep.rigidCategory, Turaev94.Providers.HopfRepRibbon.result
+LEAN_NOTE: The chosen right dual uses the antipode. Braiding supplies the left pairing on the same object.
 NOTE: SOURCE_GAP: XI.1.3.1 proves only the s-side pairing. The lecture states the opposite action and its relation to the pivotal comparison without verifying opposite evaluation/coevaluation equivariance, both opposite triangles, or the compatibility of the two choices with the packaged ribbon structure. These are obligations, not extra premises.
 
 NODE: HopfModular#opposite-dual-closure
@@ -6460,9 +6460,9 @@ EDGE: XI.4.3#quasidomination | sources/turaev94_ch11.md#HopfModular-opposite-dua
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: codex-extractor-s1
 REVIEWER: codex-slice-reviewer-01a23cab91
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
+LEAN_STATUS: PROVED
+LEAN_REF: Turaev94.RibbonSubcategory.rightDual, Turaev94.RibbonSubcategory.rigidCategory, Turaev94.Providers.HopfModular.result
+LEAN_NOTE: The restricted right dual lies in the subcategory. Its braiding supplies the left pairing on that object.
 NOTE: SOURCE_GAP: XI.5.3.3 checks V* for the s-action only. The second dual can be compared via φ↦φ∘ρ(g) from the s-action to the s⁻¹-action, using s(a)g=g s⁻¹(a). Neither this comparison nor the transport of the restricted opposite pairing appears in the printed proof.
 
 ## Lecture and convention bridges

@@ -16,6 +16,11 @@ public import Turaev94.KirbyCalculus.SurgeryEvaluation
 public import Turaev94.KirbyCalculus.SurgeryPair
 public import Turaev94.ModularCategories.Basic
 public import Turaev94.ModularCategories.Fusion
+public import Turaev94.ModularCategories.ModularProofs.Balancing
+public import Turaev94.ModularCategories.ModularProofs.Fusion
+public import Turaev94.ModularCategories.ModularProofs.ModularMatrices
+public import Turaev94.ModularCategories.ModularProofs.Orthogonality
+public import Turaev94.ModularCategories.ModularProofs.Presentation
 public import Turaev94.ModularCategories.Multiplicity
 public import Turaev94.ModularCategories.MultiplicityProofs.Composition
 public import Turaev94.ModularCategories.MultiplicityProofs.DimensionVector
@@ -65,6 +70,18 @@ public import Turaev94.RibbonHopf.Quasimodular
 public import Turaev94.RibbonHopf.QuotientProofs.Colors
 public import Turaev94.RibbonHopf.QuotientProofs.Ribbon
 public import Turaev94.RibbonHopf.QuotientProofs.TraceIdeal
+public import Turaev94.RibbonHopf.RepProofs.Closure
+public import Turaev94.RibbonHopf.RepProofs.Coevaluation
+public import Turaev94.RibbonHopf.RepProofs.Crossing
+public import Turaev94.RibbonHopf.RepProofs.Domination
+public import Turaev94.RibbonHopf.RepProofs.Duality
+public import Turaev94.RibbonHopf.RepProofs.Hexagon
+public import Turaev94.RibbonHopf.RepProofs.Monodromy
+public import Turaev94.RibbonHopf.RepProofs.Negligibility
+public import Turaev94.RibbonHopf.RepProofs.Ribbon
+public import Turaev94.RibbonHopf.RepProofs.Subcategory
+public import Turaev94.RibbonHopf.RepProofs.Tensor
+public import Turaev94.RibbonHopf.RepProofs.Trace
 public import Turaev94.RibbonHopf.Representation
 
 /-!

@@ -36,7 +36,7 @@ theorem ModularCategory.verlinde [Fintype I] [DecidableEq I]
             (d r).inv * F.hopfLinkMatrix i r * F.hopfLinkMatrix j r *
               F.hopfLinkMatrix (F.dual k) r :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.ModularVerlinde.result F
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

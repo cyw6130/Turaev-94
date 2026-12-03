@@ -31,7 +31,7 @@ theorem ModularCategory.isUnit_anomaly_and_globalDimension [Fintype I] [Decidabl
     (F : ModularCategory K C I) :
     IsUnit F.anomaly ∧ IsUnit F.globalDimension ∧ ∀ rank : F.RankChoice, IsUnit rank.D :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-by sorry
+by exact Turaev94.Providers.ModularUnits.result F
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
